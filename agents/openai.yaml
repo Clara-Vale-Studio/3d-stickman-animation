@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Stickman Animation"
+  short_description: "Plan and render vertical stickman shorts in Blender"
+  default_prompt: "Use $3d-stickman-animation to storyboard a 45-second short about a crowded elevator and prepare a Blender preview."

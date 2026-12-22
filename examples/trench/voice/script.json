@@ -1,0 +1,95 @@
+{
+  "voice": "en-US-ChristopherNeural",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "In 1915, British and German soldiers sat in trenches a hundred meters apart, and spent months trying very hard not to kill each other.",
+      "rate": "+12%",
+      "pitch": "+0Hz",
+      "gap": 0.35,
+      "card": "tommy_idle",
+      "shot": "Crane up to reveal the two opposing trenches."
+    },
+    {
+      "id": "orders",
+      "text": "Their orders were simple: shoot anything that moves.",
+      "rate": "+12%",
+      "pitch": "+0Hz",
+      "gap": 0.25,
+      "card": "officer_point",
+      "shot": "Cut close as the officer points across the field."
+    },
+    {
+      "id": "food",
+      "text": "But every evening, both sides carried hot food up to the front line, and somehow, nobody ever shot at the food.",
+      "rate": "+12%",
+      "pitch": "+0Hz",
+      "gap": 0.3,
+      "card": "fritz_pot",
+      "shot": "Follow the steam rising from the dinner pot."
+    },
+    {
+      "id": "guns",
+      "text": "The German guns hit the same empty field at the same time every night, so regularly that the British set their watches by it, and their snipers kept hitting the same spot on the same wall, over and over, just to show they could have hit you instead.",
+      "rate": "+12%",
+      "pitch": "+0Hz",
+      "gap": 0.35,
+      "card": "tommy_watch",
+      "shot": "Push in on the watch as the guns sound on cue."
+    },
+    {
+      "id": "shell",
+      "text": "Then one day, a shell landed right inside a British trench, and a German soldier climbed up and shouted across that he was very sorry, it was his own artillery's fault.",
+      "rate": "+12%",
+      "pitch": "+0Hz",
+      "gap": 0.4,
+      "card": "fritz_peek",
+      "shot": "Hold on the soldier peering over the parapet."
+    },
+    {
+      "id": "dilemma",
+      "text": "You see, if you only meet an enemy once, shooting first is the smart move. But these men woke up facing each other every single day, so if you fire today, they fire back tomorrow, and if you hold fire, so do they.",
+      "rate": "+12%",
+      "pitch": "+0Hz",
+      "gap": 0.35,
+      "card": "tommy_fists",
+      "shot": "Return to the same positions on successive mornings."
+    },
+    {
+      "id": "rule",
+      "text": "Without ever saying a word, both sides had found the winning strategy of the prisoner's dilemma: be nice first, hit back once, then forgive.",
+      "rate": "+12%",
+      "pitch": "+0Hz",
+      "gap": 0.45,
+      "card": "fritz_smile",
+      "shot": "Match the gestures on both sides of the field."
+    },
+    {
+      "id": "generals",
+      "text": "And then the generals found out.",
+      "rate": "+12%",
+      "pitch": "+0Hz",
+      "gap": 0.3,
+      "card": "general_read",
+      "shot": "Cut inside headquarters as a report arrives."
+    },
+    {
+      "id": "raids",
+      "text": "They ordered surprise night raids, and once one side kills, the other side has to answer.",
+      "rate": "+12%",
+      "pitch": "+0Hz",
+      "gap": 0.45,
+      "card": "tommy_rifle",
+      "shot": "Track the patrol under a flare."
+    },
+    {
+      "id": "callback",
+      "text": "The peace didn't die because the soldiers stopped trusting each other. It died because the men giving the orders never had to face the other side the next morning.",
+      "rate": "+12%",
+      "pitch": "+0Hz",
+      "gap": 0.0,
+      "card": "tommy_idle",
+      "shot": "Return to the opening view, then cut to headquarters."
+    }
+  ]
+}
